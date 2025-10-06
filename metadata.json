@@ -1,0 +1,5 @@
+{
+  "name": "Sala de Juegos Mágica",
+  "description": "Una aplicación web con múltiples juegos interactivos para niños. Incluye una Sopa de Letras y un Juego de Memoria, ambos con contenido infinito generado por IA para cualquier tema. ¡Diversión educativa sin fin!",
+  "requestFramePermissions": []
+}
